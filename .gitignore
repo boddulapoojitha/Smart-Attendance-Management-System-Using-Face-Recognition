@@ -1,0 +1,57 @@
+
+# Python cache files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environment
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# SQLite database
+database/*.db
+database/*.db-journal
+database/*.sqlite
+database/*.sqlite3
+
+# Face recognition trained data
+face_data/*.yml
+face_data/*.yaml
+face_data/label_map.json
+
+# Student personal images
+students/student_face_images/*
+!students/student_face_images/.gitkeep
+
+# Attendance reports
+attendance_records/daily_reports/*
+attendance_records/monthly_reports/*
+attendance_records/*.csv
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.bak
+*.swp
+
+# Test and coverage files
+.pytest_cache/
+.coverage
+htmlcov/
